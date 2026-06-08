@@ -1,0 +1,90 @@
+.grafico {
+  margin-bottom: 40px;
+  padding: 25px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(31, 64, 114, 0.08);
+  border: 1px solid rgba(255, 243, 180, 0.3);
+}
+
+.grafico h3 {
+  margin-bottom: 25px;
+  color: #1F4072;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grafico h3::before {
+  content: '📈';
+  font-size: 1.5rem;
+}
+
+.chart-tooltip {
+  background: linear-gradient(135deg, #1F4072 0%, #2a5298 100%);
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 243, 180, 0.3);
+}
+
+.tooltip-date {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #FFF3B4;
+  font-size: 0.85rem;
+}
+
+.tooltip-value {
+  color: #FFE066;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.tooltip-rate {
+  font-size: 0.75rem;
+  color: rgba(255, 243, 180, 0.8);
+  margin-top: 5px;
+}
+
+.sem-dados {
+  text-align: center;
+  padding: 60px 20px;
+  color: #1F4072;
+  background: rgba(255, 243, 180, 0.1);
+  border-radius: 16px;
+  font-weight: 500;
+}
+
+/* Estilizando o Recharts */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: rgba(31, 64, 114, 0.1);
+}
+
+.recharts-text {
+  fill: #1F4072;
+  font-weight: 500;
+}
+
+.recharts-legend-item-text {
+  color: #1F4072 !important;
+  font-weight: 600;
+}
+
+.recharts-tooltip-cursor {
+  stroke: #FFF3B4;
+  stroke-width: 2;
+}
+
+@media (max-width: 768px) {
+  .grafico {
+    padding: 15px;
+  }
+  
+  .grafico h3 {
+    font-size: 1.2rem;
+  }
+}

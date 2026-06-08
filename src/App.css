@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1F4072 0%, #2a5298 100%);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px 20px;
+  background: rgba(255, 243, 180, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 30px;
+  border: 1px solid rgba(255, 243, 180, 0.2);
+}
+
+.app-header h1 {
+  font-size: 3rem;
+  background: linear-gradient(135deg, #FFF3B4 0%, #FFE066 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.app-header p {
+  font-size: 1.1rem;
+  color: rgba(255, 243, 180, 0.9);
+  font-weight: 500;
+}
+
+.app-main {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 30px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+.seletores-principais {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.app-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  color: rgba(255, 243, 180, 0.8);
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(255, 243, 180, 0.2);
+}
+
+.app-loading, .app-error {
+  text-align: center;
+  padding: 60px 20px;
+  color: #FFF3B4;
+}
+
+.app-loading h2, .app-error h2 {
+  margin-bottom: 20px;
+}
+
+.app-error button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  background: #FFF3B4;
+  color: #1F4072;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.app-error button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  background: #FFE066;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 10px;
+  }
+  
+  .app-main {
+    padding: 20px;
+  }
+  
+  .seletores-principais {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .app-header h1 {
+    font-size: 2rem;
+  }
+}
